@@ -12,6 +12,7 @@ type Card = {
   image?: string;
   imageFallback?: string;
   label?: string;
+  linkText?: string;
   draft?: boolean;
 };
 
@@ -34,10 +35,42 @@ const sportsExtras: Card[] = [
     image: '/winsight-hero.webp',
     imageFallback: '/winsight-hero.jpg',
   },
+];
+
+// Our own products that are live today. Each links to its own site or store page.
+const products: Card[] = [
   {
-    name: 'Baseball team management app',
-    label: 'In the lab',
-    summary: 'Frozn Rope: a team management app for baseball programs. Early, and being rebuilt now.',
+    name: 'Starsift',
+    client: 'iPhone game',
+    label: 'Book II out now',
+    summary: "A sand puzzle game wrapped in a picture book, about a lamplighter and his daughter. 181 nights, each one checked to be solvable. Free, with no ads.",
+    href: 'https://apps.apple.com/us/app/starsift-sand-sort-puzzle/id6833315808',
+    linkText: 'Get it on the App Store',
+    image: '/images/work/starsift.jpg',
+  },
+  {
+    name: 'Daily Ruling',
+    client: 'Daily web game',
+    summary: "You're the ref. Five sports rule calls a day, 30 seconds each, then the real ruling and how everyone else called it.",
+    href: 'https://dailyruling.com',
+    linkText: "Play today's five",
+    image: '/images/work/daily-ruling.jpg',
+  },
+  {
+    name: 'Frozn Rope',
+    client: 'Baseball scoring app',
+    summary: 'Score the game at the field and the whole family follows live from one link. Keeps pitch counts, season stats, and works with no signal.',
+    href: 'https://froznrope.com',
+    linkText: 'Score a game',
+    image: '/images/work/frozn-rope.jpg',
+  },
+  {
+    name: 'open-bethel',
+    client: 'Open source',
+    summary: 'A ranking engine for sports teams with the math out in the open, built from head-to-head results. MIT licensed.',
+    href: 'https://open-bethel.org',
+    linkText: 'See how it works',
+    image: '/images/work/open-bethel.jpg',
   },
 ];
 
@@ -75,19 +108,26 @@ const tracks = [
     intro: 'Scouting, club operations, rankings, and video, for coaches, clubs, and fans.',
     cards: sports,
   },
+  {
+    id: 'products',
+    label: 'Our own products',
+    title: 'Things we made because we wanted them.',
+    intro: 'Games and tools of our own, live today.',
+    cards: products,
+  },
 ];
 ---
 
 <BaseLayout
   title="Work"
-  description="Case studies from Londonberry: taking AI-built prototypes to production, and the sports apps we've built for coaches, clubs, and fans."
+  description="Case studies from Londonberry: taking AI-built prototypes to production, the sports apps we've built for coaches, clubs, and fans, and our own games and products."
   jsonLd={portfolioLd}
 >
   <section class="pt-16 md:pt-20 pb-4">
     <div class="max-w-6xl mx-auto px-6">
       <h1 class="text-4xl md:text-6xl font-black text-heading leading-tight">What we've built.</h1>
       <p class="text-lg md:text-xl text-body/80 mt-4 leading-relaxed">
-        Two kinds of work: getting AI-built prototypes ready for real users, and sports apps.
+        Getting AI-built prototypes ready for real users, sports apps, and a few products of our own.
       </p>
     </div>
   </section>
@@ -130,7 +170,7 @@ const tracks = [
                   </div>
                   <h3 class="text-xl md:text-2xl font-bold text-heading group-hover:text-primary transition-colors">{card.name}</h3>
                   <p class="text-body/80 leading-relaxed mt-3">{card.summary}</p>
-                  {card.href && <span class="inline-block mt-4 text-primary font-semibold text-sm">Read the case study &rarr;</span>}
+                  {card.href && <span class="inline-block mt-4 text-primary font-semibold text-sm">{card.linkText ?? 'Read the case study'} &rarr;</span>}
                 </div>
               </Tag>
             );
