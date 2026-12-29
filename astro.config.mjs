@@ -35,6 +35,8 @@ export default defineConfig({
   site: 'https://londonberry.com',
   output: 'static',
   trailingSlash: 'always',
+  // Astro 7 defaults to 'jsx', which drops spaces between inline elements.
+  compressHTML: true,
   integrations: [
     sitemap({
       filter: (page) => !page.includes('/api/'),
