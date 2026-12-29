@@ -6,6 +6,8 @@ track: production
 order: 1
 stack: ["Next.js", "TypeScript", "Postgres", "Claude", "Vercel"]
 approved: true
+image: "/images/work/ai-guardrails.webp"
+imageAlt: "Games imported from a pasted schedule wait as Proposed. Nothing reaches families until a director clicks Confirm."
 ---
 
 ## The problem

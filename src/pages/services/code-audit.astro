@@ -74,7 +74,7 @@ const serviceLd = {
     <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
       <p class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Code Audit &amp; Security Review</p>
       <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">Find the debt <span class="text-white/60">before it finds you.</span></h1>
-      <p class="text-lg md:text-xl text-white/85 max-w-2xl leading-relaxed mb-8">
+      <p class="text-lg md:text-xl text-white/85 leading-relaxed mb-8">
         A senior read of your codebase for security holes, reliability risks, and the structural shortcuts that slow every change. You get a prioritized findings report and a fix plan, not a vague verdict. Built for fast-moving teams and AI-generated codebases.
       </p>
       <div class="flex flex-col sm:flex-row gap-4">
@@ -92,7 +92,7 @@ const serviceLd = {
   <section class="py-20 md:py-24 border-b border-muted/30">
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-bold uppercase tracking-widest text-heading/60 mb-2">What We Audit</h2>
-      <p class="text-2xl md:text-3xl font-bold text-heading mb-10 max-w-3xl">Where the debt hides, and what we check.</p>
+      <p class="text-2xl md:text-3xl font-bold text-heading mb-10">Where the debt hides, and what we check.</p>
       <div class="grid md:grid-cols-2 gap-8">
         {[
           { h: "Security and auth", b: "Authentication and authorization logic, input validation, secrets management, and the auth gaps that copy-paste leaves behind." },
@@ -115,7 +115,7 @@ const serviceLd = {
   <section class="py-20 md:py-24 border-b border-muted/30">
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-bold uppercase tracking-widest text-heading/60 mb-2">How It Works</h2>
-      <p class="text-2xl md:text-3xl font-bold text-heading mb-10 max-w-3xl">Scope, audit, report, fix.</p>
+      <p class="text-2xl md:text-3xl font-bold text-heading mb-10">Scope, audit, report, fix.</p>
       <div class="grid md:grid-cols-4 gap-10">
         <div>
           <h3 class="text-xl font-bold text-heading mb-3">1. Scope</h3>
@@ -139,12 +139,12 @@ const serviceLd = {
 
   <!-- FAQ -->
   <section id="faq" class="py-20 md:py-24">
-    <div class="max-w-3xl mx-auto px-6">
+    <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-bold uppercase tracking-widest text-heading/60 mb-2">FAQ</h2>
       <p class="text-2xl md:text-3xl font-bold text-heading mb-10">Common questions.</p>
       <div class="space-y-8">
         {faqs.map((f) => (
-          <div class="border-b border-muted/30 pb-6">
+          <div class="border-b border-muted/30 pb-6 last:border-0 last:pb-0">
             <h3 class="text-lg font-bold text-heading mb-3">{f.q}</h3>
             <p class="text-body/80 leading-relaxed">{f.a}</p>
           </div>
@@ -178,7 +178,7 @@ const serviceLd = {
   <section class="bg-primary text-white py-16 md:py-20">
     <div class="max-w-6xl mx-auto px-6 text-center">
       <h2 class="text-3xl md:text-4xl font-bold mb-4">Want eyes on your code?</h2>
-      <p class="text-lg text-white/85 mb-8 max-w-xl mx-auto">
+      <p class="text-lg text-white/85 mb-8">
         First call is free. Send the repo, we'll scope an audit and tell you what we'd look at first.
       </p>
       <a href="/contact" class="bg-white text-primary px-8 py-3 rounded-md font-bold text-sm uppercase tracking-wide hover:bg-white/90 transition-colors inline-block">

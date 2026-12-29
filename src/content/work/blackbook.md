@@ -7,6 +7,8 @@ track: sports
 order: 10
 stack: ["Next.js", "Postgres", "Stripe", "Claude", "Vercel"]
 approved: true
+image: "/images/work/blackbook.webp"
+imageAlt: "Page one of a sample Blackbook scouting report, built from demo data."
 ---
 
 ## The problem
@@ -19,6 +21,11 @@ Blackbook makes advance-scout reports a coach can print and carry into the dugou
 
 - **The PDF is the product.** The website is a quick preview and a checkout.
 - **AI-assisted, scout-reviewed.** AI does the heavy lifting on the data, and a person reviews every report before it goes out.
+
+<figure>
+  <img src="/images/work/blackbook-hitters.webp" alt="Two hitter breakdowns from the sample report, each with stats, how to pitch the hitter, and a spray chart." width="1224" height="660" loading="lazy" decoding="async" />
+  <figcaption>Hitter breakdowns with spray charts, from the sample report. Demo data, not real players.</figcaption>
+</figure>
 
 ## Results
 

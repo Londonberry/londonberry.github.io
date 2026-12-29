@@ -161,10 +161,10 @@ const navItems = [
   </head>
   <body class="bg-white text-body font-sans antialiased">
     <header class="bg-primary overflow-visible relative z-10">
-      <nav class="max-w-6xl mx-auto px-6 pt-5 pb-8 flex items-center justify-between">
+      <nav class="max-w-6xl mx-auto px-6 pt-5 pb-8 flex items-center justify-between gap-6">
         <a href="/" class="flex items-center gap-3">
           <img src="/images/brand/logomark-white.svg" alt="" class="h-14 w-14" />
-          <span class="text-white font-black text-3xl tracking-tight uppercase">Londonberry</span>
+          <span class="text-white font-black text-xl min-[380px]:text-3xl xl:text-2xl tracking-tight uppercase">Londonberry</span>
         </a>
         <div class="hidden xl:flex items-center gap-2">
           {navItems.map(item => {
@@ -189,7 +189,7 @@ const navItems = [
         </button>
       </nav>
       <!-- Mobile menu -->
-      <div id="mobile-menu" class="hidden xl:hidden px-6 pb-4">
+      <div id="mobile-menu" class="hidden xl:hidden max-w-6xl mx-auto px-6 pb-4">
         <div class="flex flex-col gap-3">
           {navItems.map(item => (
             <a href={item.href} class={currentPath === item.href ? "text-white text-sm font-bold uppercase tracking-wide" : "text-white/90 hover:text-white text-sm font-semibold uppercase tracking-wide"}>{item.label}</a>
@@ -236,7 +236,7 @@ const navItems = [
           </div>
         </div>
         <div class="border-t border-white/10 mt-8 pt-8 text-center">
-          <p class="text-white/50 text-xs">&copy; {new Date().getFullYear()} Londonberry. All rights reserved. Jacksonville, FL.</p>
+          <p class="text-white/70 text-xs">&copy; {new Date().getFullYear()} Londonberry. All rights reserved. Jacksonville, FL.</p>
         </div>
       </div>
     </footer>
@@ -251,6 +251,30 @@ const navItems = [
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f0a5289d8a0b4c4fa63ecdd63fae70e0"}'></script>
 
     <!-- HubSpot Embed Code -->
+    <!-- Chat. On phones HubSpot's greeting pops open over the page, so it only loads when tapped. -->
+    <button id="chat-open" type="button" hidden aria-label="Open chat" class="fixed right-4 bottom-4 z-50 h-14 w-14 rounded-full bg-heading text-white shadow-lg flex items-center justify-center [&[hidden]]:hidden">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H11l-5 4v-4H4z" />
+      </svg>
+    </button>
+    <script is:inline>
+      if (window.matchMedia('(max-width: 767px)').matches) {
+        window.hsConversationsSettings = { loadImmediately: false };
+        window.hsConversationsOnReady = [
+          function () {
+            // HubSpot calls this again after the chat loads.
+            if (window.chatButtonReady) return;
+            window.chatButtonReady = true;
+            var button = document.getElementById('chat-open');
+            button.hidden = false;
+            button.addEventListener('click', function () {
+              button.hidden = true;
+              window.HubSpotConversations.widget.load({ widgetOpen: true });
+            });
+          },
+        ];
+      }
+    </script>
     <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/245928732.js"></script>
   </body>
 </html>

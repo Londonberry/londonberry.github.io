@@ -74,7 +74,7 @@ const serviceLd = {
     <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
       <p class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Fractional CTO</p>
       <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">A CTO's judgment.<br/><span class="text-white/60">Without the CTO's salary.</span></h1>
-      <p class="text-lg md:text-xl text-white/85 max-w-2xl leading-relaxed mb-8">
+      <p class="text-lg md:text-xl text-white/85 leading-relaxed mb-8">
         Fractional CTO services for founders building AI-native products. Architecture, hiring, vendor choices, code review, and roadmap ownership, on retainer. Built for the stage where a full-time CTO is too early but flying blind is too risky.
       </p>
       <div class="flex flex-col sm:flex-row gap-4">
@@ -92,7 +92,7 @@ const serviceLd = {
   <section class="py-20 md:py-24 border-b border-muted/30">
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-bold uppercase tracking-widest text-heading/60 mb-2">What We Own</h2>
-      <p class="text-2xl md:text-3xl font-bold text-heading mb-10 max-w-3xl">The technical seat, fully, for a slice of the hours.</p>
+      <p class="text-2xl md:text-3xl font-bold text-heading mb-10">The technical seat, fully, for a slice of the hours.</p>
       <div class="grid md:grid-cols-2 gap-8">
         {[
           { h: "Architecture & stack decisions", b: "Pick the boring choices on purpose. Avoid the bills that come due in 18 months." },
@@ -115,7 +115,7 @@ const serviceLd = {
   <section class="py-20 md:py-24 border-b border-muted/30">
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-bold uppercase tracking-widest text-heading/60 mb-2">Who This Is For</h2>
-      <p class="text-2xl md:text-3xl font-bold text-heading mb-10 max-w-3xl">Three founder profiles we work with most.</p>
+      <p class="text-2xl md:text-3xl font-bold text-heading mb-10">Three founder profiles we work with most.</p>
       <div class="grid md:grid-cols-3 gap-10">
         <div>
           <h3 class="text-xl font-bold text-heading mb-3">Solo technical founder</h3>
@@ -135,12 +135,12 @@ const serviceLd = {
 
   <!-- FAQ -->
   <section id="faq" class="py-20 md:py-24">
-    <div class="max-w-3xl mx-auto px-6">
+    <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-xs font-bold uppercase tracking-widest text-heading/60 mb-2">FAQ</h2>
       <p class="text-2xl md:text-3xl font-bold text-heading mb-10">Common questions.</p>
       <div class="space-y-8">
         {faqs.map((f) => (
-          <div class="border-b border-muted/30 pb-6">
+          <div class="border-b border-muted/30 pb-6 last:border-0 last:pb-0">
             <h3 class="text-lg font-bold text-heading mb-3">{f.q}</h3>
             <p class="text-body/80 leading-relaxed">{f.a}</p>
           </div>
@@ -174,7 +174,7 @@ const serviceLd = {
   <section class="bg-primary text-white py-16 md:py-20">
     <div class="max-w-6xl mx-auto px-6 text-center">
       <h2 class="text-3xl md:text-4xl font-bold mb-4">Want to talk?</h2>
-      <p class="text-lg text-white/85 mb-8 max-w-xl mx-auto">
+      <p class="text-lg text-white/85 mb-8">
         First call is free, no pitch. We'll tell you whether a fractional CTO is actually what you need, or something cheaper would work.
       </p>
       <a href="/contact" class="bg-white text-primary px-8 py-3 rounded-md font-bold text-sm uppercase tracking-wide hover:bg-white/90 transition-colors inline-block">

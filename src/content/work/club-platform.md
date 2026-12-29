@@ -6,6 +6,8 @@ track: sports
 order: 11
 stack: ["Next.js", "TypeScript", "Postgres", "Stripe Connect", "Clerk", "Vercel"]
 approved: true
+image: "/images/work/club-platform.webp"
+imageAlt: "Tryout registration: pick a tryout and type, and the fee updates as you go."
 ---
 
 ## The problem
@@ -17,6 +19,11 @@ A travel ball club runs on registration season: tryouts, season signups, waivers
 - **Registration:** tryout and season signups, waivers, jersey packages, and a dashboard of everyone registered.
 - **Payments:** each club gets its own Stripe account, with checkout, installment plans, and a way to record offline payments.
 - **Schedules:** import a tournament schedule, and the club director confirms it before any games are created.
+
+<figure>
+  <img src="/images/work/club-dashboard.webp" alt="Director dashboard showing completed and in-progress tryout registrations by group." width="1160" height="700" loading="lazy" decoding="async" />
+  <figcaption>The director dashboard, shown with sample numbers.</figcaption>
+</figure>
 
 ## What makes it production
 
